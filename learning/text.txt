@@ -63,3 +63,5 @@ prevent overfitting by penalizing larger weights. This adjustment allows AdamW t
 achieve more effective regularization and better generalization; thus, AdamW is frequently used in the training of LLMs.
 
 7. As mentioned earlier, interested readers can try to train the model on 60,000 public domain books from Project Gutenberg, where this overfitting does not occur; see appendix B for details. 
+
+8. an epoch refers to one complete pass through the entire training datase

@@ -23,8 +23,8 @@ class MultiHeadAttention(nn.Module):
         # inputs now given in batches
         b, num_tokens, d_in = inputs.shape # gets a 3D array
         keys = self.wk(inputs)
-        values = self.wq(inputs)
-        queries = self.wv(inputs)
+        values = self.wv(inputs)
+        queries = self.wq(inputs)
 
         # reshaping the matrix from (b, num_tokens, d_out) to (b, num_tokens, head_num, head_dim)
         keys = keys.view(b, num_tokens, self.num_heads, self.head_dim)
